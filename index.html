@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отчёты — личные отчёты в Google Sheets</title>
+<style>:root{color-scheme:light;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#203047;background:#f4f6fa}*{box-sizing:border-box}body{margin:0;padding:40px 20px;line-height:1.65}main{max-width:800px;margin:auto;background:#fff;border:1px solid #dfe5ee;border-radius:16px;padding:clamp(24px,5vw,48px)}nav,footer{font-size:.95rem}nav{display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #e6eaf0;padding-bottom:18px}a{color:#1754a3;text-underline-offset:3px}a:focus-visible{outline:3px solid #1754a3;outline-offset:4px}h1{font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.2;margin:30px 0 20px}h2{font-size:1.2rem;margin-top:28px;line-height:1.4}p,ul{margin:14px 0}li{margin:8px 0}.note{background:#f0f5fc;border-left:3px solid #3972bb;padding:12px 16px}.muted{color:#536176}footer{border-top:1px solid #e6eaf0;margin-top:32px;padding-top:18px}code{font-size:.95em;overflow-wrap:anywhere}a{overflow-wrap:anywhere}@media(max-width:480px){body{padding:16px 10px}main{border-radius:10px}}</style>
+</head>
+<body>
+<main>
+<nav aria-label="Основная навигация"><a href="index.html">Отчёты</a><a href="privacy.html">Конфиденциальность</a></nav>
+<h1>Отчёты</h1>
+<p>Инструмент владельца для создания, чтения и редактирования личных отчётов в Google Sheets.</p>
+<p>Приложение использует командный инструмент gog под управлением OpenClaw: команды выполняются локально или на сервере владельца. Это инструмент для личного использования, а не публичный сервис с регистрацией.</p>
+<h2>Доступ к Google</h2>
+<p>Подключение аккаунта выполняется через Google OAuth с согласия владельца. Разрешение <code>spreadsheets</code> позволяет читать и изменять таблицы Google Sheets в пределах прав подключённого аккаунта; оно не ограничено только выбранными файлами. Разрешение <code>drive.file</code> относится к файлам, созданным приложением или явно разрешённым ему пользователем, а не ко всему Google Drive.</p>
+<p>Для определения подключённого аккаунта также используются базовые разрешения идентификации Google, включая адрес электронной почты.</p>
+<h2>Обработка и контроль</h2>
+<p>Данные отчётов обрабатываются командами владельца и автоматизированными сценариями OpenClaw на сервере. OAuth-токены хранятся в защищённом хранилище ключей (keyring) на сервере. Подробнее об обработке данных, её известных границах и отзыве доступа — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+<p class="note">Этот публичный сайт содержит только описание приложения и политику. Здесь нет входа в аккаунт, формы загрузки отчётов или публикации личных таблиц.</p>
+
+<footer>Контакт владельца: <a href="mailto:haineko82@gmail.com">haineko82@gmail.com</a></footer>
+</main>
+</body>
+</html>
